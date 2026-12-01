@@ -1,0 +1,52 @@
+[
+  {
+    "vendor_name": "Adobe Creative Cloud",
+    "average_amount": 59.99,
+    "billing_cycle": "quarterly",
+    "number_of_occurrences": 3,
+    "last_payment_date": "2026-07-08",
+    "next_expected_payment_date": "2026-10-08",
+    "classification": "subscription",
+    "confidence_score": 0.93
+  },
+  {
+    "vendor_name": "City Fitness Club",
+    "average_amount": 39.0,
+    "billing_cycle": "monthly",
+    "number_of_occurrences": 6,
+    "last_payment_date": "2026-06-20",
+    "next_expected_payment_date": "2026-07-20",
+    "classification": "recurring_payment",
+    "confidence_score": 0.95
+  },
+  {
+    "vendor_name": "Netflix",
+    "average_amount": 15.49,
+    "billing_cycle": "monthly",
+    "number_of_occurrences": 6,
+    "last_payment_date": "2026-06-05",
+    "next_expected_payment_date": "2026-07-05",
+    "classification": "subscription",
+    "confidence_score": 1.0
+  },
+  {
+    "vendor_name": "Northside Power",
+    "average_amount": 84.91,
+    "billing_cycle": "monthly",
+    "number_of_occurrences": 6,
+    "last_payment_date": "2026-06-02",
+    "next_expected_payment_date": "2026-07-02",
+    "classification": "recurring_payment",
+    "confidence_score": 0.89
+  },
+  {
+    "vendor_name": "Spotify Premium",
+    "average_amount": 10.99,
+    "billing_cycle": "monthly",
+    "number_of_occurrences": 6,
+    "last_payment_date": "2026-06-12",
+    "next_expected_payment_date": "2026-07-12",
+    "classification": "subscription",
+    "confidence_score": 1.0
+  }
+]

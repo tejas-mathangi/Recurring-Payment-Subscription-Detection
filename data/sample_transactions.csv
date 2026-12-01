@@ -1,0 +1,30 @@
+transaction_date,description,amount,transaction_type
+2026-01-05,Netflix,15.49,debit
+2026-02-05,Netflix,15.49,debit
+2026-03-05,Netflix,15.49,debit
+2026-04-05,Netflix,15.49,debit
+2026-05-05,Netflix,15.49,debit
+2026-06-05,Netflix,15.49,debit
+2026-01-12,Spotify Premium,10.99,debit
+2026-02-12,Spotify Premium,10.99,debit
+2026-03-12,Spotify Premium,10.99,debit
+2026-04-12,Spotify Premium,10.99,debit
+2026-05-12,Spotify Premium,10.99,debit
+2026-06-12,Spotify Premium,10.99,debit
+2026-01-20,City Fitness Club,39.00,debit
+2026-02-20,City Fitness Club,39.00,debit
+2026-03-20,City Fitness Club,39.00,debit
+2026-04-20,City Fitness Club,39.00,debit
+2026-05-20,City Fitness Club,39.00,debit
+2026-06-20,City Fitness Club,39.00,debit
+2026-01-08,Adobe Creative Cloud,59.99,debit
+2026-04-08,Adobe Creative Cloud,59.99,debit
+2026-07-08,Adobe Creative Cloud,59.99,debit
+2026-01-02,Northside Power,82.13,debit
+2026-02-02,Northside Power,85.24,debit
+2026-03-02,Northside Power,78.91,debit
+2026-04-02,Northside Power,93.08,debit
+2026-05-02,Northside Power,89.77,debit
+2026-06-02,Northside Power,80.34,debit
+2026-05-15,Bookshop Downtown,24.50,debit
+2026-06-01,Online Store Refund,12.00,credit
